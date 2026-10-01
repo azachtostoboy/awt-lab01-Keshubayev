@@ -3,7 +3,7 @@ import Link from "next/link";
 export default function Home() {
     return (
         <main className="min-h-[calc(100vh-73px)] bg-zinc-950 text-zinc-100 flex flex-col items-center justify-center p-8 relative overflow-hidden">
-            {/* Атмосферные световые акценты (лесной свежий мх + янтарный свет лаунжа) */}
+
             <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-emerald-900/20 rounded-full blur-3xl pointer-events-none"></div>
             <div className="absolute bottom-10 right-10 w-72 h-72 bg-amber-600/10 rounded-full blur-3xl pointer-events-none"></div>
 

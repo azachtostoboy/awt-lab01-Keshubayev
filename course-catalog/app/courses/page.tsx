@@ -1,32 +1,29 @@
-import { getCourses } from "@/lib/courses";
-import CourseCard from "@/components/CourseCard";
+import CourseCard from "../../components/CourseCard";
+import { getCourses } from "../../lib/courses";
 
 export default async function CoursesPage() {
     const courses = await getCourses();
 
     return (
-        <main className="min-h-[calc(100vh-73px)] bg-zinc-950 text-zinc-100 p-8">
-            <div className="max-w-4xl mx-auto">
-                <div className="mb-8">
-                    <h1 className="text-3xl md:text-4xl font-extrabold tracking-tight text-white mb-2">
-                        Каталог курсов <span className="text-emerald-400">Forest</span>
-                    </h1>
-                    <p className="text-zinc-400">
-                        Выберите направление для погружения в мир современных веб-технологий.
-                    </p>
+        <main className="max-w-6xl mx-auto px-6 py-12">
+            {/* Шапка страницы в стиле Forest Lounge */}
+            <div className="mb-10 space-y-3">
+                <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-950/60 border border-emerald-800/40 text-emerald-400 text-xs font-medium tracking-wide">
+                    <span>🌲 Образовательные программы</span>
                 </div>
-                <div className="grid gap-6 md:grid-cols-2">
-                    {courses.map((course) => (
-                        <CourseCard
-                            key={course.id}
-                            id={course.id}
-                            title={course.title}
-                            description={course.description}
-                            credits={course.credits}
-                            likes={course.likes}
-                        />
-                    ))}
-                </div>
+                <h1 className="text-4xl font-extrabold tracking-tight text-white">
+                    Каталог курсов
+                </h1>
+                <p className="text-zinc-400 text-base max-w-2xl">
+                    Исследуйте актуальные курсы по веб-разработке, базам данных и искусственному интеллекту.
+                </p>
+            </div>
+
+            {/* Адаптивная сетка: 1 колонка на мобилках, 2 на планшетах, 3 на десктопах */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                {courses.map((course: any) => (
+                    <CourseCard key={course.id} {...course} />
+                ))}
             </div>
         </main>
     );
