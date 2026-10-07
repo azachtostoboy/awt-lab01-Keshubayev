@@ -19,14 +19,14 @@ export default function CourseCard({
                                        likes,
                                    }: CourseCardProps) {
     return (
-        <Link href={`/courses/${id}`} className="block h-full group">
-            <Card className="relative overflow-hidden h-full flex flex-col justify-between bg-zinc-950/70 border border-zinc-800/80 rounded-2xl p-6 hover:border-emerald-500/70 hover:shadow-xl hover:shadow-emerald-950/30 transition-all duration-300">
-                {/* Мягкий изумрудный подсвет при наведении (как было в вашем оригинале) */}
-                <div className="absolute -right-12 -bottom-12 w-36 h-36 bg-emerald-500/10 rounded-full blur-2xl group-hover:bg-emerald-500/20 transition-all duration-500 pointer-events-none" />
+        <Link href={`/courses/${id}`} className="group block h-full">
+            <Card className="relative overflow-hidden h-full flex flex-col justify-between bg-zinc-950/70 border border-zinc-800/80 rounded-2xl p-6 transition-all duration-300 group-hover:border-emerald-500 group-hover:shadow-2xl group-hover:shadow-emerald-950/50 group-hover:-translate-y-1">
+                {/* Изумрудный неоновый подсвет при наведении */}
+                <div className="absolute -right-12 -bottom-12 w-40 h-40 bg-emerald-500/10 rounded-full blur-3xl group-hover:bg-emerald-500/25 transition-all duration-500 pointer-events-none" />
 
                 <div>
                     <CardHeader className="p-0 mb-3">
-                        <CardTitle className="text-xl font-bold text-zinc-100 group-hover:text-emerald-400 transition-colors">
+                        <CardTitle className="text-xl font-bold text-zinc-100 group-hover:text-emerald-400 transition-colors duration-200">
                             {title}
                         </CardTitle>
                     </CardHeader>
@@ -38,7 +38,7 @@ export default function CourseCard({
                     </CardContent>
                 </div>
 
-                {/* Нижняя панель с кредитами и лайками */}
+                {/* Нижняя панель */}
                 <div className="flex items-center justify-between pt-4 border-t border-zinc-800/80 text-sm mt-auto z-10">
           <span className="text-zinc-400">
             Кредиты: <strong className="text-emerald-400 font-semibold">{credits}</strong>
@@ -46,7 +46,7 @@ export default function CourseCard({
                     <Button
                         variant="ghost"
                         size="sm"
-                        className="text-zinc-300 hover:text-emerald-400 hover:bg-emerald-950/40 rounded-lg px-2.5 transition"
+                        className="text-zinc-300 hover:text-emerald-400 hover:bg-emerald-950/60 border border-transparent hover:border-emerald-800/40 rounded-lg px-2.5 transition"
                     >
                         ❤️ <span className="ml-1 font-medium">{likes}</span>
                     </Button>

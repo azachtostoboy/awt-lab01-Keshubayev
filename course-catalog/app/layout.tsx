@@ -19,20 +19,34 @@ export default function RootLayout({
         <html lang="ru" className={inter.className}>
         <body className="bg-zinc-950 text-zinc-100 min-h-screen selection:bg-emerald-500 selection:text-white">
         <header className="border-b border-zinc-800/80 bg-zinc-950/80 backdrop-blur-md sticky top-0 z-50">
-            <nav className="max-w-5xl mx-auto px-6 py-3 flex justify-between items-center">
-                <Link href="/" className="flex items-center gap-2 text-emerald-400 font-bold text-lg">
+            <nav className="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+                {/* Логотип со свечением текста */}
+                <Link
+                    href="/"
+                    className="flex items-center gap-2 text-emerald-400 font-bold text-lg hover:drop-shadow-[0_0_10px_rgba(52,211,153,0.7)] transition-all duration-200"
+                >
                     <span>🌲</span>
                     <span>Forest Catalog</span>
                 </Link>
 
-                <div className="flex items-center gap-2">
-                    <Link href="/" className="px-3 py-2 rounded-md text-sm font-medium text-zinc-300 hover:text-white hover:bg-zinc-900 transition">
+                {/* Только светящиеся надписи без фона и рамок */}
+                <div className="flex items-center gap-6">
+                    <Link
+                        href="/"
+                        className="text-sm font-medium text-zinc-400 hover:text-emerald-400 hover:drop-shadow-[0_0_8px_rgba(52,211,153,0.6)] transition-all duration-200"
+                    >
                         Главная
                     </Link>
-                    <Link href="/courses" className="px-3 py-2 rounded-md text-sm font-medium text-zinc-300 hover:text-white hover:bg-zinc-900 transition">
+                    <Link
+                        href="/courses"
+                        className="text-sm font-medium text-zinc-400 hover:text-emerald-400 hover:drop-shadow-[0_0_8px_rgba(52,211,153,0.6)] transition-all duration-200"
+                    >
                         Курсы
                     </Link>
-                    <Link href="/about" className="px-3 py-2 rounded-md text-sm font-medium text-zinc-300 hover:text-white hover:bg-zinc-900 transition">
+                    <Link
+                        href="/about"
+                        className="text-sm font-medium text-zinc-400 hover:text-emerald-400 hover:drop-shadow-[0_0_8px_rgba(52,211,153,0.6)] transition-all duration-200"
+                    >
                         О нас
                     </Link>
                 </div>
