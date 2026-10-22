@@ -20,7 +20,6 @@ export default function RootLayout({
         <body className="bg-zinc-950 text-zinc-100 min-h-screen selection:bg-emerald-500 selection:text-white">
         <header className="border-b border-zinc-800/80 bg-zinc-950/80 backdrop-blur-md sticky top-0 z-50">
             <nav className="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
-                {/* Логотип со свечением текста */}
                 <Link
                     href="/"
                     className="flex items-center gap-2 text-emerald-400 font-bold text-lg hover:drop-shadow-[0_0_10px_rgba(52,211,153,0.7)] transition-all duration-200"
@@ -29,7 +28,6 @@ export default function RootLayout({
                     <span>Forest Catalog</span>
                 </Link>
 
-                {/* Только светящиеся надписи без фона и рамок */}
                 <div className="flex items-center gap-6">
                     <Link
                         href="/"
@@ -42,6 +40,12 @@ export default function RootLayout({
                         className="text-sm font-medium text-zinc-400 hover:text-emerald-400 hover:drop-shadow-[0_0_8px_rgba(52,211,153,0.6)] transition-all duration-200"
                     >
                         Курсы
+                    </Link>
+                    <Link
+                        href="/filter"
+                        className="text-sm font-medium text-zinc-400 hover:text-emerald-400 hover:drop-shadow-[0_0_8px_rgba(52,211,153,0.6)] transition-all duration-200"
+                    >
+                        Filter
                     </Link>
                     <Link
                         href="/about"
